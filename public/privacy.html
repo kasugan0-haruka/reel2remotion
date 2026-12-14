@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy · Reel2Remotion</title>
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0e0e10;
+      --card: #151517;
+      --border: #2c2c30;
+      --text: #f5f5f7;
+      --muted: #a2a2ac;
+      --accent: #c1f879;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 15px/1.68 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    header, main, footer {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 24px;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    h1 { font-size: 28px; letter-spacing: -0.03em; margin: 8px 0 6px; }
+    h2 { font-size: 18px; margin: 28px 0 10px; color: #fff; }
+    p, li { color: #d6d6de; }
+    .meta { color: var(--muted); font-size: 13px; margin-bottom: 24px; }
+    .box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin: 20px 0;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      justify-content: space-between;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>Reel2Remotion</strong>
+    <nav aria-label="Legal navigation">
+      <a href="/">← Back to Studio</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Last updated: December 15, 2026 · Operated by Kasugano Studio</p>
+
+    <div class="box">
+      <strong>Local-First Summary:</strong> Reel2Remotion runs as a static client-side web studio. We do not operate user accounts, tracking cookies, analytics scripts, or server-side storage for your videos or API keys.
+    </div>
+
+    <h2>1. Information Processed Locally in Your Browser</h2>
+    <p>When you preview demo projects, edit scene parameters, or export a standalone Remotion TypeScript ZIP archive on <code>reel2remotion.kasugano-haruka.com</code>, all rendering and archive bundling happen locally inside your browser tab. Your reference video files and exported source archives are never uploaded to our servers.</p>
+
+    <h2>2. Bring-Your-Own-Key (BYOK) Video Imports</h2>
+    <p>If you choose to import a reference clip using your own OpenAI-compatible API key, your browser extracts local audio beat timings and samples 4–12 storyboard JPEG frames, then sends that request directly over HTTPS from your browser to the API endpoint you selected (with <code>store: false</code> requested by default). Your API key is held strictly in volatile tab memory and cleared immediately when you click <em>Clear key</em> or close/reload the page.</p>
+
+    <h2>3. Payments &amp; Digital Fulfillment (Creem)</h2>
+    <p>Optional purchases of <strong>Reel2Remotion Pro — 6 Beat-Synced Launch Templates</strong> ($29.00 USD one-time) are processed by our Merchant of Record, <strong>Creem</strong> (<code>creem.io</code>). When you complete checkout on Creem, Creem collects your billing email, payment method details, and tax/country information needed to process payment, issue tax-compliant receipts, and deliver your digital download (<code>Reel2Remotion-Pro.zip</code>). We do not receive or store your full payment card numbers.</p>
+
+    <h2>4. Hosting Logs</h2>
+    <p>Static assets are delivered via Vercel and Cloudflare DNS, which process standard transient HTTP request metadata (such as IP address and user-agent) solely for network routing, TLS delivery, and DDoS/security protection.</p>
+
+    <h2>5. Contact &amp; Data Requests</h2>
+    <p>For any privacy questions, order data inquiries, or deletion requests, email us at <a href="mailto:apocalypse.rem.sora@gmail.com">apocalypse.rem.sora@gmail.com</a>. We respond to all inquiries within 3 business days.</p>
+  </main>
+  <footer>
+    <span>© 2026 Kasugano Studio · Reel2Remotion</span>
+    <span>
+      <a href="/terms.html">Terms of Service</a> ·
+      <a href="mailto:apocalypse.rem.sora@gmail.com">apocalypse.rem.sora@gmail.com</a>
+    </span>
+  </footer>
+</body>
+</html>

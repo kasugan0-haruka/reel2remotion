@@ -1,0 +1,11 @@
+node_modules/
+.work/
+.vercel/
+dist/
+.env*
+!.env.example
+verification/
+product/
+pro/
+*.tsbuildinfo
+
